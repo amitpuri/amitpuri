@@ -220,7 +220,7 @@ A practical guide to driving low-code innovation, governance, and scalable digit
 
 <div align="center">
 
-[![Book advisory session today](https://amitpuri.github.io/artifacts/images/header-brand-wide.gif)](https://topmate.io/amitpuri)
+[![Book advisory session today](/assets/header-brand-wide.gif)](https://topmate.io/amitpuri)
 
 Looking to navigate Enterprise AI integration, semantic knowledge architectures, or cloud transformation strategies?
 
