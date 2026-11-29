@@ -287,9 +287,9 @@ Looking to navigate Enterprise AI integration, semantic knowledge architectures,
 
 | Platform / Initiative | Core Focus & Competencies | Link |
 |:----------------------|:--------------------------|:-----|
-| 🌐 **OpenAGI Stack** | Production AI blueprints, RAG pipelines, GPU FinOps, multi-agent orchestration & vLLM tuning | [openagistack.com](https://www.openagistack.com) |
+| 🌐 **Open AGI Stack** | Production AI blueprints, RAG pipelines, GPU FinOps, multi-agent orchestration & vLLM tuning | [openagistack.com](https://www.openagistack.com) |
 | 📡 **The IoT World** | Edge intelligence, industrial IoT architectures, sensor telemetry & embodied AI robotics | [go.theiotworld.io](https://go.theiotworld.io) |
-| 📰 **OpenAGI News** | Curated research publications, technical digests, frontier LLMs & open AGI analysis | [openagi.news](https://www.openagi.news) |
+| 📰 **Open AGI News** | Curated research publications, technical digests, frontier LLMs & open AGI analysis | [openagi.news](https://www.openagi.news) |
 | 🏛️ **Dr. Amit Puri Foundation** | Amplifying human ingenuity in the age of AI, human-AI collaboration & research acceleration | [dramitpurifoundation.org](https://www.dramitpurifoundation.org) |
 | 📐 **Design Pattern FYI** | Catalog of 789+ architectural patterns spanning Agentic AI, cloud, microservices & distributed systems | [designpattern.fyi](https://designpattern.fyi) |
 | 🕉️ **Shrimad Bhagavad Gita** | *Gita Samvad* conversational wisdom assistant harmonizing timeless philosophy with ethical AI | [go.shrimadbhagavadgita.org](https://go.shrimadbhagavadgita.org) |
