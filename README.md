@@ -53,7 +53,7 @@ Enterprise AI stalls on **meaning**, not model capability. **Open AGI Stack Sema
 
 ---
 
-## 🏛️ The Four-Plane Operating Architecture
+## 🏛️ The Four-Plane Operating Architecture - [explore](https://openagistack-semantics.github.io/)
 
 An enterprise operating blueprint designed to decouple slow, human-governed business meaning from high-speed, validated operational facts.
 
@@ -119,7 +119,7 @@ The runtime environment where conversational agents interact with enterprise sys
 
 ---
 
-## 🔍 SenseGraph Engine
+## 🔍 SenseGraph Engine - [explore](https://openagistack-sensegraph.github.io/)
 
 Natural human communication is inherently casual, nuanced, and ambiguous. **SenseGraph** translates unstructured user queries into grounded **knowledge graphs** and **scoped vector retrieval**, enabling autonomous agents to act on verifiable meaning rather than raw surface text.
 
