@@ -36,7 +36,7 @@ I am a seasoned technologist with over two decades of experience driving global 
 
 # 🌐 Open AGI Stack
 
-### *The Semantic Intelligence Layer for Enterprise AI*
+### *The Semantic Intelligence for Enterprise AI*
 
 **From AI that sounds right to AI that truly understands.**  
 *Give your enterprise agents the business context your people already carry.*
