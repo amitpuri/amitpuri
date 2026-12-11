@@ -43,9 +43,11 @@ I am a seasoned technologist with over two decades of experience driving global 
 
 <br/>
 
-[![Open AGI Stack Semantic Intelligence](assets/semantic-intelligence.png)](https://www.openagistack.com/articles/open-agi-stack-semantic-article/)
+[![Open AGI Stack Semantic Intelligence](/assets/semantic-intelligence.png)](https://www.openagistack.com/articles/open-agi-stack-semantic-article/)
 
 [📖 Read the Semantic Intelligence Architecture](https://www.openagistack.com/articles/open-agi-stack-semantic-article/) · [☕ Why Bad Data Gets In: The $5 Coffee Order](https://www.openagistack.com/articles/The-5-dollar-Coffee-Order-Why-Bad-Data-Gets-In-and-How-to-Stop-It/)
+
+[![Open AGI Stack - Semantic Architecture and Governed Knowledge Graph](/assets/Open-AGI-Stack-Semantic-Architecture-and-Governed-Knowledge-Graph.jpeg)](https://go.openagistack.com)
 
 </div>
 
@@ -59,7 +61,7 @@ An enterprise operating blueprint designed to decouple slow, human-governed busi
 
 <div align="center">
 
-[![Four-Plane Architecture Blueprint](assets/semantic-intelligence-semantics.png)](https://www.openagistack.com/images/products/semantic-intelligence-semantics.png)
+[![Four-Plane Architecture Blueprint](/assets/semantic-intelligence-semantics.png)](https://www.openagistack.com/images/products/semantic-intelligence-semantics.png)
 
 </div>
 
@@ -125,7 +127,7 @@ Natural human communication is inherently casual, nuanced, and ambiguous. **Sens
 
 <div align="center">
 
-[![SenseGraph 6-Stage Pipeline](assets/semantic-intelligence-sensegraph.png)](https://www.openagistack.com/images/products/semantic-intelligence-sensegraph.png)
+[![SenseGraph 6-Stage Pipeline](/assets/semantic-intelligence-sensegraph.png)](https://www.openagistack.com/images/products/semantic-intelligence-sensegraph.png)
 
 </div>
 
@@ -241,7 +243,7 @@ Looking to navigate Enterprise AI integration, semantic knowledge architectures,
 
 <div align="center">
 
-[![AI-Blended & Forward Deployed Engineering](assets/banner-1.png)](https://go.openagistack.com)
+[![AI-Blended & Forward Deployed Engineering](/assets/banner-1.png)](https://go.openagistack.com)
 
 </div>
 
@@ -256,7 +258,7 @@ Looking to navigate Enterprise AI integration, semantic knowledge architectures,
 
 <div align="center">
 
-[![Platform Engineering & Shift-Left](assets/banner-2.png)](https://go.openagistack.com)
+[![Platform Engineering & Shift-Left](/assets/banner-2.png)](https://go.openagistack.com)
 
 </div>
 
@@ -271,7 +273,7 @@ Looking to navigate Enterprise AI integration, semantic knowledge architectures,
 
 <div align="center">
 
-[![Shift-Right, ODD & API-First Mesh](assets/banner-3.png)](https://go.openagistack.com)
+[![Shift-Right, ODD & API-First Mesh](/assets/banner-3.png)](https://go.openagistack.com)
 
 </div>
 
