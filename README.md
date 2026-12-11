@@ -47,7 +47,7 @@ I am a seasoned technologist with over two decades of experience driving global 
 
 [📖 Read the Semantic Intelligence Architecture](https://www.openagistack.com/articles/open-agi-stack-semantic-article/) · [☕ Why Bad Data Gets In: The $5 Coffee Order](https://www.openagistack.com/articles/The-5-dollar-Coffee-Order-Why-Bad-Data-Gets-In-and-How-to-Stop-It/)
 
-[![Open AGI Stack - Semantic Architecture and Governed Knowledge Graph](/assets/Open-AGI-Stack-Semantic-Architecture-and-Governed-Knowledge-Graph.jpeg)](https://go.openagistack.com)
+[![Open AGI Stack - Semantic Architecture and Governed Knowledge Graph](/assets/Open-AGI-Stack-Semantic-Architecture-and-Governed-Knowledge-Graph.png)](https://go.openagistack.com)
 
 </div>
 
