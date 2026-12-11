@@ -53,6 +53,12 @@ I am a seasoned technologist with over two decades of experience driving global 
 
 Enterprise AI stalls on **meaning**, not model capability. **Open AGI Stack Semantics** translates human-curated policies, business glossaries, and domain schemas into executable semantic intelligence that AI agents can **verify, cite, and run**.
 
+---
+
+**Open AGI Stack Semantics** nests **Open AGI Stack SenseGraph** within an agent boundary, connecting a reference chat path and surrounding portal, control, data, memory, and observability components. The entire stack sits atop a 13-port infrastructure abstraction with multi-cloud/local adapters and T0–T4 landing-zone tiers.
+
+---
+
 <div align="center">
         
 [![Open AGI Stack - Enterprise Semantic Intelligence Architecture](/assets/Open-AGI-Stack-Enterprise-Semantic-Intelligence-Architecture.png)](https://go.openagistack.com)
