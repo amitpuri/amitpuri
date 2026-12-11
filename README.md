@@ -53,6 +53,12 @@ I am a seasoned technologist with over two decades of experience driving global 
 
 Enterprise AI stalls on **meaning**, not model capability. **Open AGI Stack Semantics** translates human-curated policies, business glossaries, and domain schemas into executable semantic intelligence that AI agents can **verify, cite, and run**.
 
+<div align="center">
+        
+[![Open AGI Stack - Enterprise Semantic Intelligence Architecture](/assets/Open-AGI-Stack-Enterprise-Semantic-Intelligence-Architecture.png)](https://go.openagistack.com)
+
+</div>
+
 ---
 
 ## 🏛️ The Four-Plane Operating Architecture - [explore](https://openagistack-semantics.github.io/)
