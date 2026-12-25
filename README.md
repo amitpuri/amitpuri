@@ -55,7 +55,7 @@ Enterprise AI stalls on **meaning**, not model capability. **Open AGI Stack Sema
 
 ---
 
-**Open AGI Stack Semantics** nests **Open AGI Stack SenseGraph** within an agent boundary, connecting a reference chat path and surrounding portal, control, data, memory, and observability components. The entire stack sits atop a 13-port infrastructure abstraction with multi-cloud/local adapters and T0–T4 landing-zone tiers.
+**Open AGI Stack Semantics** nests **Open AGI Stack SenseGraph** within an agent boundary, connecting a reference Agent Interaction path and surrounding portal, control, data, memory, and observability components. The entire stack sits atop a 13-port infrastructure abstraction with multi-cloud/local adapters and T0–T4 landing-zone tiers.
 
 ---
 
