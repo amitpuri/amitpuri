@@ -205,7 +205,7 @@ Kickstart your semantic architecture with standard starter packs in **Turtle (`.
 
 <div align="center">
 
-[![Citizen Development in Microsoft 365 Book Promotion](https://amitpuri.github.io/artifacts/assets/images/ebook-cd-m365/m365-book-promo-banner-01.png)](http://go.amitpuri.com/cd)
+[![Citizen Development in Microsoft 365 Book Promotion](assets/m365-book-promo-banner-01.png)](http://go.amitpuri.com/cd)
 
 ### *Citizen Development in Microsoft 365 with Power Platform*
 A practical guide to driving low-code innovation, governance, and scalable digital solutions across enterprise teams.
