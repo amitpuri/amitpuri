@@ -41,7 +41,7 @@ I am a seasoned technologist with over two decades of experience driving global 
 **From AI that sounds right to AI that truly understands.**  
 *Give your enterprise agents the business context your people already carry.*
 
-![Open AGI Stack](/slider.svg)
+[![Open AGI Stack](/slider.svg)](https://go.openagistack.com)
 
 <br/>
 
