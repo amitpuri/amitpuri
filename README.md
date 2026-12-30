@@ -41,6 +41,8 @@ I am a seasoned technologist with over two decades of experience driving global 
 **From AI that sounds right to AI that truly understands.**  
 *Give your enterprise agents the business context your people already carry.*
 
+![Open AGI Stack](/slider.svg)
+
 <br/>
 
 [![Open AGI Stack Semantic Intelligence](/assets/semantic-intelligence.png)](https://www.openagistack.com/articles/open-agi-stack-semantic-article/)
