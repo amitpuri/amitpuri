@@ -201,6 +201,12 @@ Kickstart your semantic architecture with standard starter packs in **Turtle (`.
 | **🏦 BFSI Core** | **Banking · Financial services · Insurance** · Accounts, instruments, lending, risk ratings, policies & KYC/AML | Turtle (`.ttl`), RDF/XML (`.rdf`) |
 ---
 
+In the age of AI, human ingenuity stays warmly at the heart of the story—bringing personal intent, lived experience, values, and quiet moral judgment to give meaning and direction to every step.
+
+[![Amplifying Human Ingenuity in the Age of AI](assets/Amplifying-Human-Ingenuity-in-the-Age-of-AI.jpg)](https://go.dramitpurifoundation.org)
+
+Rather than stepping aside, we gently guide the process, trusting AI to handle the grounded, everyday execution within thoughtful boundaries while we stay close to reflect, question, and refine what truly matters. Together, it becomes a calm, steady partnership where technology supports our purpose, and every choice remains thoughtfully, accountably human.
+
 ## 📚 Research & Publications
 
 <div align="center">
